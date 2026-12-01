@@ -56,6 +56,10 @@ jobs:
           cp platform-decompiled/CarScannerMaui.Droid.Common/NativeShiftStream.cs profile-inspection/NativeShiftStream.cs
           strings resources/lib/arm64-v8a/libarc.bin.so | grep -i -E 'shift|stream|profile|crypt|decrypt|encrypt' > profile-inspection/native-strings.txt || true
           cat profile-inspection/native-strings.txt
+          find platform-decompiled/CarScannerMaui.Droid.Common -maxdepth 1 -type f -printf '%f\n' | sort > profile-inspection/droid-common-files.txt
+          grep -R -n -E 'static .* e\(|native .* e\(|extern .* e\(|EntryPoint|Register\(' platform-decompiled/CarScannerMaui.Droid.Common > profile-inspection/native-bridge.txt || true
+          cat profile-inspection/droid-common-files.txt
+          cat profile-inspection/native-bridge.txt
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
