@@ -1,0 +1,11 @@
+package androidx.work;
+
+import android.content.Context;
+import com.google.common.util.concurrent.ListenableFuture;
+import java.util.UUID;
+
+/* JADX INFO: compiled from: r8-map-id-605460050435b9170cc599cb551ca9babcb8ad40528542e9f0b0df416fd92d4b */
+/* JADX INFO: loaded from: classes.dex */
+public interface ProgressUpdater {
+    ListenableFuture updateProgress(Context context, UUID uuid, Data data);
+}

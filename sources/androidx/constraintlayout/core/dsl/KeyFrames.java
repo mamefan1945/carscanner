@@ -1,0 +1,30 @@
+package androidx.constraintlayout.core.dsl;
+
+import java.util.ArrayList;
+
+/* JADX INFO: compiled from: r8-map-id-605460050435b9170cc599cb551ca9babcb8ad40528542e9f0b0df416fd92d4b */
+/* JADX INFO: loaded from: classes.dex */
+public class KeyFrames {
+    public final ArrayList a = new ArrayList();
+
+    public void add(Keys keys) {
+        this.a.add(keys);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder();
+        ArrayList arrayList = this.a;
+        if (!arrayList.isEmpty()) {
+            sb.append("keyFrames:{\n");
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                sb.append(((Keys) obj).toString());
+            }
+            sb.append("},\n");
+        }
+        return sb.toString();
+    }
+}

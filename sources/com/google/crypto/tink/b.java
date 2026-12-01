@@ -1,0 +1,16 @@
+package com.google.crypto.tink;
+
+/* JADX INFO: compiled from: r8-map-id-605460050435b9170cc599cb551ca9babcb8ad40528542e9f0b0df416fd92d4b */
+/* JADX INFO: loaded from: classes.dex */
+public final class b {
+    public static final b b = new b();
+    public final int a;
+
+    public b() {
+        this.a = 0;
+    }
+
+    public b(int i) {
+        this.a = i;
+    }
+}

@@ -1,0 +1,131 @@
+package com.android.billingclient.api;
+
+import defpackage.b2;
+
+/* JADX INFO: compiled from: r8-map-id-605460050435b9170cc599cb551ca9babcb8ad40528542e9f0b0df416fd92d4b */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class f {
+    public static final BillingResult A;
+    public static final BillingResult B;
+    public static final BillingResult C;
+    public static final BillingResult D;
+    public static final BillingResult E;
+    public static final BillingResult a;
+    public static final BillingResult b;
+    public static final BillingResult c;
+    public static final BillingResult d;
+    public static final BillingResult e;
+    public static final BillingResult f;
+    public static final BillingResult g;
+    public static final BillingResult h;
+    public static final BillingResult i;
+    public static final BillingResult j;
+    public static final BillingResult k;
+    public static final BillingResult l;
+    public static final BillingResult m;
+    public static final BillingResult n;
+    public static final BillingResult o;
+    public static final BillingResult p;
+    public static final BillingResult q;
+    public static final BillingResult r;
+    public static final BillingResult s;
+    public static final BillingResult t;
+    public static final BillingResult u;
+    public static final BillingResult v;
+    public static final BillingResult w;
+    public static final BillingResult x;
+    public static final BillingResult y;
+    public static final BillingResult z;
+    public static final /* synthetic */ int zzF = 0;
+
+    static {
+        BillingResult.Builder builderNewBuilder = BillingResult.newBuilder();
+        builderNewBuilder.setResponseCode(3);
+        builderNewBuilder.setDebugMessage("Google Play In-app Billing API version is less than 3");
+        builderNewBuilder.build();
+        BillingResult.Builder builderNewBuilder2 = BillingResult.newBuilder();
+        builderNewBuilder2.setResponseCode(3);
+        builderNewBuilder2.setDebugMessage("Google Play In-app Billing API version is less than 9");
+        a = builderNewBuilder2.build();
+        b = b2.i(3, "Billing service unavailable on device.");
+        c = b2.i(2, "Billing service unavailable on device.");
+        d = b2.i(5, "Client is already in the process of connecting to billing service.");
+        BillingResult.Builder builderNewBuilder3 = BillingResult.newBuilder();
+        builderNewBuilder3.setResponseCode(5);
+        builderNewBuilder3.setDebugMessage("The list of SKUs can't be empty.");
+        builderNewBuilder3.build();
+        BillingResult.Builder builderNewBuilder4 = BillingResult.newBuilder();
+        builderNewBuilder4.setResponseCode(5);
+        builderNewBuilder4.setDebugMessage("SKU type can't be empty.");
+        builderNewBuilder4.build();
+        BillingResult.Builder builderNewBuilder5 = BillingResult.newBuilder();
+        builderNewBuilder5.setResponseCode(5);
+        builderNewBuilder5.setDebugMessage("Product type can't be empty.");
+        e = builderNewBuilder5.build();
+        f = b2.i(-2, "Client does not support extra params.");
+        g = b2.i(5, "Invalid purchase token.");
+        h = b2.i(6, "An internal error occurred.");
+        BillingResult.Builder builderNewBuilder6 = BillingResult.newBuilder();
+        builderNewBuilder6.setResponseCode(5);
+        builderNewBuilder6.setDebugMessage("SKU can't be null.");
+        builderNewBuilder6.build();
+        BillingResult.Builder builderNewBuilder7 = BillingResult.newBuilder();
+        builderNewBuilder7.setResponseCode(0);
+        i = builderNewBuilder7.build();
+        j = b2.i(-1, "Service connection is disconnected.");
+        k = b2.i(2, "Timeout communicating with service.");
+        l = b2.i(-2, "Client does not support subscriptions.");
+        m = b2.i(-2, "Client does not support subscriptions update.");
+        BillingResult.Builder builderNewBuilder8 = BillingResult.newBuilder();
+        builderNewBuilder8.setResponseCode(-2);
+        builderNewBuilder8.setDebugMessage("Client does not support get purchase history.");
+        builderNewBuilder8.build();
+        BillingResult.Builder builderNewBuilder9 = BillingResult.newBuilder();
+        builderNewBuilder9.setResponseCode(-2);
+        builderNewBuilder9.setDebugMessage("Client does not support price change confirmation.");
+        n = builderNewBuilder9.build();
+        o = b2.i(-2, "Play Store version installed does not support cross selling products.");
+        p = b2.i(-2, "Client does not support multi-item purchases.");
+        q = b2.i(-2, "Client does not support offer_id_token.");
+        r = b2.i(-2, "Client does not support ProductDetails.");
+        s = b2.i(-2, "Client does not support in-app messages.");
+        BillingResult.Builder builderNewBuilder10 = BillingResult.newBuilder();
+        builderNewBuilder10.setResponseCode(-2);
+        builderNewBuilder10.setDebugMessage("Client does not support user choice billing.");
+        builderNewBuilder10.build();
+        BillingResult.Builder builderNewBuilder11 = BillingResult.newBuilder();
+        builderNewBuilder11.setResponseCode(-2);
+        builderNewBuilder11.setDebugMessage("Play Store version installed does not support external offer.");
+        t = builderNewBuilder11.build();
+        u = b2.i(-2, "Play Store version installed does not support multi-item purchases with season pass in one cart.");
+        v = b2.i(-2, "Play Store version installed does not support querying AutoPay plan purchase.");
+        w = b2.i(-2, "Play Store version installed does not support including suspended subscriptions.");
+        x = b2.i(5, "Unknown feature");
+        y = b2.i(-2, "Play Store version installed does not support get billing config.");
+        z = b2.i(-2, "Query product details with serialized docid is not supported.");
+        BillingResult.Builder builderNewBuilder12 = BillingResult.newBuilder();
+        builderNewBuilder12.setResponseCode(-2);
+        builderNewBuilder12.setDebugMessage("Play Store version installed does not support launching external offer flow.");
+        builderNewBuilder12.build();
+        BillingResult.Builder builderNewBuilder13 = BillingResult.newBuilder();
+        builderNewBuilder13.setResponseCode(4);
+        builderNewBuilder13.setDebugMessage("Item is unavailable for purchase.");
+        A = builderNewBuilder13.build();
+        B = b2.i(-2, "Query product details with developer specified account is not supported.");
+        C = b2.i(-2, "Play Store version installed does not support alternative billing only.");
+        D = b2.i(5, "To use this API you must specify a PurchasesUpdateListener when initializing a BillingClient.");
+        E = b2.i(6, "An error occurred while retrieving billing override.");
+        BillingResult.Builder builderNewBuilder14 = BillingResult.newBuilder();
+        builderNewBuilder14.setResponseCode(-2);
+        builderNewBuilder14.setDebugMessage("Play Store version installed does not support the provided billing program.");
+        builderNewBuilder14.build();
+        BillingResult.Builder builderNewBuilder15 = BillingResult.newBuilder();
+        builderNewBuilder15.setResponseCode(-2);
+        builderNewBuilder15.setDebugMessage("Play Store version installed does not support launching external links.");
+        builderNewBuilder15.build();
+    }
+
+    public static BillingResult a(int i2, String str) {
+        return b2.i(i2, str);
+    }
+}
