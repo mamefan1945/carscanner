@@ -110,6 +110,7 @@ jobs:
               }
           }
           JAVA
+          mkdir -p /tmp/ghidra-project
           "$GHIDRA_HOME/support/analyzeHeadless" /tmp/ghidra-project transform -import resources/lib/arm64-v8a/libvndctx.so -scriptPath profile-inspection -postScript ExportNativeDecomp.java profile-inspection/native-decompiled.c -deleteProject
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
