@@ -79,7 +79,7 @@ jobs:
           cat profile-inspection/native-transform-disassembly.txt
           aarch64-linux-gnu-objdump -d --start-address=0x22f1c --stop-address=0x26000 resources/lib/arm64-v8a/libvndctx.so > profile-inspection/native-transform-helpers-disassembly.txt
           cp resources/lib/arm64-v8a/libvndctx.so profile-inspection/libvndctx.so
-          curl -fL --retry 3 'https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261109.zip' -o /tmp/ghidra.zip
+          curl -fL --retry 3 'https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip' -o /tmp/ghidra.zip
           unzip -q /tmp/ghidra.zip -d /tmp
           GHIDRA_HOME="$(find /tmp -maxdepth 1 -type d -name 'ghidra_*' | head -1)"
           cat > profile-inspection/ExportNativeDecomp.java <<'JAVA'
