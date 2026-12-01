@@ -86,6 +86,7 @@ jobs:
           import ghidra.app.decompiler.DecompInterface;
           import ghidra.app.decompiler.DecompileResults;
           import ghidra.program.model.listing.Function;
+          import ghidra.app.script.GhidraScript;
           import java.io.FileWriter;
           import java.io.PrintWriter;
           public class ExportNativeDecomp extends GhidraScript {
