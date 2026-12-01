@@ -99,7 +99,7 @@ jobs:
                   out.println("IMAGE BASE " + currentProgram.getImageBase() + " MIN " + currentProgram.getMinAddress() + " MAX " + currentProgram.getMaxAddress());
                   FunctionIterator all = currentProgram.getFunctionManager().getFunctions(true);
                   while (all.hasNext()) { Function q = all.next(); long off = q.getEntryPoint().getOffset(); if (off < 0x40000L || q.getName().contains("n7q3v1")) out.println("FUNCTION " + q.getName() + " " + q.getEntryPoint()); }
-                  long[] addrs = {0x22d20L, 0x22f1cL, 0x230fcL, 0x24ae4L, 0x25540L, 0x286a4L, 0x290c8L, 0x29110L};
+                  long[] addrs = {0x22d20L, 0x22f1cL, 0x230fcL, 0x24ae4L, 0x25540L, 0x286a4L, 0x286ecL, 0x287acL, 0x287f4L, 0x28890L, 0x288dcL, 0x28924L, 0x28970L, 0x28a18L, 0x28a90L, 0x28b2cL, 0x28b74L, 0x28bbcL, 0x290c8L, 0x29110L, 0x2915cL, 0x2920cL};
                   for (long a : addrs) {
                       Address target = currentProgram.getImageBase().add(a);
                       Function f = currentProgram.getFunctionManager().getFunctionAt(target);
