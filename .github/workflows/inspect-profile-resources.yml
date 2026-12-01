@@ -35,6 +35,17 @@ jobs:
           (out / "report.json").write_text(json.dumps(report, indent=2))
           print(json.dumps(report, indent=2))
           PY
+      - name: Decompile Android platform assemblies and locate stream transforms
+        shell: bash
+        run: |
+          dotnet tool install --global ilspycmd
+          export PATH="$PATH:$HOME/.dotnet/tools"
+          mkdir -p platform-decompiled
+          ilspycmd -p -o platform-decompiled dlls/CarScannerMaui.Droid.dll
+          ilspycmd -p -o platform-decompiled-main dlls/CarScannerMaui.dll
+          grep -R -n -E 'GetShiftStream2|GetShiftStream3|GetShiftStream\(' platform-decompiled platform-decompiled-main > profile-inspection/shift-stream-implementations.txt || true
+          cat profile-inspection/shift-stream-implementations.txt
+          grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
           name: carscanner-profile-intermediates
