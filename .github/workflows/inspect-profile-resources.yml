@@ -86,6 +86,8 @@ jobs:
           import ghidra.app.decompiler.DecompInterface;
           import ghidra.app.decompiler.DecompileResults;
           import ghidra.program.model.listing.Function;
+          import ghidra.program.model.listing.FunctionIterator;
+          import ghidra.program.model.address.Address;
           import ghidra.app.script.GhidraScript;
           import java.io.FileWriter;
           import java.io.PrintWriter;
@@ -94,9 +96,15 @@ jobs:
                   DecompInterface d = new DecompInterface();
                   d.openProgram(currentProgram);
                   PrintWriter out = new PrintWriter(new FileWriter(getScriptArgs()[0]));
+                  out.println("IMAGE BASE " + currentProgram.getImageBase() + " MIN " + currentProgram.getMinAddress() + " MAX " + currentProgram.getMaxAddress());
+                  FunctionIterator all = currentProgram.getFunctionManager().getFunctions(true);
+                  while (all.hasNext()) { Function q = all.next(); long off = q.getEntryPoint().getOffset(); if (off < 0x40000L || q.getName().contains("n7q3v1")) out.println("FUNCTION " + q.getName() + " " + q.getEntryPoint()); }
                   long[] addrs = {0x22d20L, 0x22f1cL, 0x230fcL, 0x24ae4L, 0x25540L, 0x286a4L, 0x290c8L, 0x29110L};
                   for (long a : addrs) {
-                      Function f = currentProgram.getFunctionManager().getFunctionAt(toAddr(a));
+                      Address target = currentProgram.getImageBase().add(a);
+                      Function f = currentProgram.getFunctionManager().getFunctionAt(target);
+                      if (f == null) f = currentProgram.getFunctionManager().getFunctionContaining(target);
+                      if (f == null) f = currentProgram.getFunctionManager().getFunctionAt(toAddr(a));
                       if (f == null) f = currentProgram.getFunctionManager().getFunctionContaining(toAddr(a));
                       if (f == null) f = createFunction(toAddr(a), "sub_" + Long.toHexString(a));
                       out.println("\\n===== ADDRESS 0x" + Long.toHexString(a) + " FUNCTION " + (f == null ? "NOT_FOUND" : f.getName()) + " =====");
