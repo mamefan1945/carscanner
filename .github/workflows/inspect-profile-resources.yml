@@ -14,6 +14,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           lfs: true
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
       - name: Decompress embedded profile resources
         shell: bash
         run: |
@@ -75,6 +79,38 @@ jobs:
           cat profile-inspection/native-transform-disassembly.txt
           aarch64-linux-gnu-objdump -d --start-address=0x22f1c --stop-address=0x26000 resources/lib/arm64-v8a/libvndctx.so > profile-inspection/native-transform-helpers-disassembly.txt
           cp resources/lib/arm64-v8a/libvndctx.so profile-inspection/libvndctx.so
+          curl -fL --retry 3 'https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261109.zip' -o /tmp/ghidra.zip
+          unzip -q /tmp/ghidra.zip -d /tmp
+          GHIDRA_HOME="$(find /tmp -maxdepth 1 -type d -name 'ghidra_*' | head -1)"
+          cat > profile-inspection/ExportNativeDecomp.java <<'JAVA'
+          import ghidra.app.decompiler.DecompInterface;
+          import ghidra.app.decompiler.DecompileResults;
+          import ghidra.program.model.listing.Function;
+          import java.io.FileWriter;
+          import java.io.PrintWriter;
+          public class ExportNativeDecomp extends GhidraScript {
+              public void run() throws Exception {
+                  DecompInterface d = new DecompInterface();
+                  d.openProgram(currentProgram);
+                  PrintWriter out = new PrintWriter(new FileWriter(getScriptArgs()[0]));
+                  long[] addrs = {0x22d20L, 0x22f1cL, 0x230fcL, 0x24ae4L, 0x25540L, 0x286a4L, 0x290c8L, 0x29110L};
+                  for (long a : addrs) {
+                      Function f = currentProgram.getFunctionManager().getFunctionAt(toAddr(a));
+                      if (f == null) f = currentProgram.getFunctionManager().getFunctionContaining(toAddr(a));
+                      if (f == null) f = createFunction(toAddr(a), "sub_" + Long.toHexString(a));
+                      out.println("\\n===== ADDRESS 0x" + Long.toHexString(a) + " FUNCTION " + (f == null ? "NOT_FOUND" : f.getName()) + " =====");
+                      if (f != null) {
+                          DecompileResults r = d.decompileFunction(f, 180, monitor);
+                          if (r.decompileCompleted()) out.println(r.getDecompiledFunction().getC());
+                          else out.println("DECOMPILER ERROR: " + r.getErrorMessage());
+                      }
+                  }
+                  out.close();
+                  d.dispose();
+              }
+          }
+          JAVA
+          "$GHIDRA_HOME/support/analyzeHeadless" /tmp/ghidra-project transform -import resources/lib/arm64-v8a/libvndctx.so -scriptPath profile-inspection -postScript ExportNativeDecomp.java profile-inspection/native-decompiled.c -deleteProject
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
