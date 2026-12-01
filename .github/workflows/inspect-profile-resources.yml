@@ -69,6 +69,9 @@ jobs:
             (strings "$f" | grep -i -E 'shift|stream|transform|profile|decrypt|encrypt|vndctx|vndres' || true) >> profile-inspection/native-export-inspection.txt
           done
           cat profile-inspection/native-export-inspection.txt
+          cp platform-decompiled/c.cs profile-inspection/obfuscated-string-decoder.cs
+          (llvm-objdump -d --start-address=0x22d20 --stop-address=0x22f1fc resources/lib/arm64-v8a/libvndctx.so || objdump -d resources/lib/arm64-v8a/libvndctx.so) > profile-inspection/native-transform-disassembly.txt
+          cat profile-inspection/native-transform-disassembly.txt
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
