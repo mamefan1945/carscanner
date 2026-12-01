@@ -60,6 +60,7 @@ jobs:
           grep -R -n -E 'static .* e\(|native .* e\(|extern .* e\(|EntryPoint|Register\(' platform-decompiled/CarScannerMaui.Droid.Common > profile-inspection/native-bridge.txt || true
           cat profile-inspection/droid-common-files.txt
           cat profile-inspection/native-bridge.txt
+          cp platform-decompiled/CarScannerMaui.Droid.Common/b.cs profile-inspection/native-bridge-class.cs
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
