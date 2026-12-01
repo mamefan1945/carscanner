@@ -53,6 +53,9 @@ jobs:
           cat profile-inspection/native-shift-references.txt
           find . -type f \( -iname '*.so' -o -iname '*.a' -o -iname '*.dll' \) | sort > profile-inspection/native-libraries.txt
           cat profile-inspection/native-libraries.txt
+          cp platform-decompiled/CarScannerMaui.Droid.Common/NativeShiftStream.cs profile-inspection/NativeShiftStream.cs
+          strings resources/lib/arm64-v8a/libarc.bin.so | grep -i -E 'shift|stream|profile|crypt|decrypt|encrypt' > profile-inspection/native-strings.txt || true
+          cat profile-inspection/native-strings.txt
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
