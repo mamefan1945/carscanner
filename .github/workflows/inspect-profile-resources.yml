@@ -1,6 +1,10 @@
 name: Inspect embedded Car Scanner profiles
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/inspect-profile-resources.yml'
 jobs:
   inspect:
     runs-on: ubuntu-latest
