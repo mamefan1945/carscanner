@@ -1,0 +1,38 @@
+name: Inspect embedded Car Scanner profiles
+on:
+  workflow_dispatch:
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Decompress embedded profile resources
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import lzma, pathlib, hashlib, json
+          root = pathlib.Path("decompiled")
+          out = pathlib.Path("profile-inspection")
+          out.mkdir(exist_ok=True)
+          report = {}
+          for name in ["profiles_cat", "profiles_db_0", "profiles_db_1", "profiles_db_2", "profiles_db_3"]:
+              p = root / ("CarScannerMaui.EmbeddedFiles." + name)
+              raw = p.read_bytes()
+              item = {"source_bytes": len(raw), "source_sha256": hashlib.sha256(raw).hexdigest(), "prefix_hex": raw[:24].hex()}
+              try:
+                  decoded = lzma.decompress(raw, format=lzma.FORMAT_ALONE)
+                  (out / (name + ".lzma-out")).write_bytes(decoded)
+                  item.update({"lzma": "ok", "decoded_bytes": len(decoded), "decoded_sha256": hashlib.sha256(decoded).hexdigest(), "decoded_prefix_hex": decoded[:64].hex(), "decoded_prefix_ascii": decoded[:64].decode("ascii", "replace")})
+              except Exception as e:
+                  item.update({"lzma": "failed", "error": repr(e)})
+              report[name] = item
+          (out / "report.json").write_text(json.dumps(report, indent=2))
+          print(json.dumps(report, indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: carscanner-profile-intermediates
+          path: profile-inspection/
+          retention-days: 7
