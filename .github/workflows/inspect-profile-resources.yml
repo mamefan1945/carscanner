@@ -49,6 +49,10 @@ jobs:
           cat profile-inspection/shift-stream-implementations.txt
           sed -n '560,635p' platform-decompiled/CarScannerMaui.Droid.Services/PlatformCommonServiceImplementationDroid.cs > profile-inspection/platform-common-service-methods.txt
           cat profile-inspection/platform-common-service-methods.txt
+          grep -R -n -E 'class NativeShiftStream|NativeShiftStream|DllImport|LibraryImport' platform-decompiled platform-decompiled-main > profile-inspection/native-shift-references.txt || true
+          cat profile-inspection/native-shift-references.txt
+          find . -type f \( -iname '*.so' -o -iname '*.a' -o -iname '*.dll' \) | sort > profile-inspection/native-libraries.txt
+          cat profile-inspection/native-libraries.txt
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
