@@ -1,0 +1,1221 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CarScannerMaui</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="CarScannerMaui.EmbeddedFiles.brands.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.AlfaRomeo.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.BMW.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Changan.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.chery_cvt25.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Chrysler.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Continental_Synerject_Easy_U.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.delphimt05.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Fiat.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Ford.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.GM.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh54wd.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5bcm.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5gen2.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5tod.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5_4G63T.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Honda.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Hyundai_Kia.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.isuzu.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.JaguarLandRover.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.ladavestangpp.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Lambo.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Lincoln.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Mazda.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Mercedes_Benz.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Mercury.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Mitsubishi.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Nissan.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.OBDII.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Oldsmobile.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Peugeot_Citroen.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Plymouth.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Porsche.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Proton.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Renault.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Saab.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Subaru.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Suzuki.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.TOYOTA.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Volvo.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.ВАЗ_Bosch_M7.9.7.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.ВАЗ_Январь_5.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.УАЗ_Bosch_ME17.9.71.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.a4b9adaptations.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.fabianj.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.havalh5.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.haval_hut.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.hondareset.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.hyundaiparkingbrake.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.kiabcm.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.kiadashboardvariant.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.kiaengine2124actuators.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.kiaenginelowactuators.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.kiaservice.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.kiasmartjunction.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.kiatpms.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.leafze0.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.mqbadaptations.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.mqb_camera_fusion.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.mqb_swap_custom_coding.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.pq26adaptations.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.pq26newrapid2020.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.pq35adaptations.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.q7mq8.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.rav4.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.t32.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.tiggo7plus_bcm.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.tiguan1fl.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.tlcprado150.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.tnffl.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vagmeb.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vagplatforms.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.vagmodelcodes_crypto.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vestam86.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vestang.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.volvo.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.yeti.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.ABSESC_X_ALL_1003.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.ABSESC_X_ALL_10C0.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.APB_H45_P32M_V16.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.A_IVI.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.A_IVI_Premium_Amplifier_v0.12__1.2.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.ClimBoxGen1__2.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.ClimBoxGen3__4.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.Cluster_L1_L2_SW_ALL.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.CLUSTER_X52_X67_X79_X92_ALL.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.CLUSTER_XBG_XBC_XBA_XBB_PY1B_X07_X98_X87_X82_XHA_XNN_ALL.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.CMFB_CEPS_JTEKT_V3.2_20181030T122041.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EDC17C84_11_10C0.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMM2_T4_VS_SW_1__1_5.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMM2_T4_VS_SW_2_3_4_5.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_10.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_11_12_13.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_14_15.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS312X_11_10C0.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3140_11_1003.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3140_29_1003.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3141_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3141_29.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3150_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3155_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3160_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3160_29.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3161_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS3161_29.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS316x_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.EMS316x_29.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.H45_ph2_METER.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MD1CS006_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MD1CS006_29.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MD1CS016_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MD1CS016_29.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MDG1_7A00_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MDG1_7A00_29.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.ME17_920_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.ME17_923_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MEG17_920_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.MG1CA_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.N_P32M_BCM_20100621_MHPark_forPh2.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.N_PB1D_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.PP_vesta.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.PP_vesta_ng.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.renault.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.SID307_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.SID309_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.SID310_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.SID321_11.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.T4_VS_BCM_SW_ALL.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.T4_VS_HFM_2.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.Renault.V50_1.db" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Changan.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.delphimt05.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh54wd.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5bcm.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5gen2.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5tod.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5_4G63T.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Hyundai_Kia.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.OBDII.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Renault.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db.ru" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.Chrysler.db.tr" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db.de" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.mqb_light_functions" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.mqb_light_types" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.profiles_cat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.profiles_db_0" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.profiles_db_1" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.profiles_db_2" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.profiles_db_3" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.001_96D5" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.002_22B5" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.003_D478" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.004_6086" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.005_094C" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.006_CF3A" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.007_5C8A" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.008_390E" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.F4" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.G7" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.I3" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.I7" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.IB" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.J6" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.JA" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.JC" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.KN" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.L2" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.LK" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.LP" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M1" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M2" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M9" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.MB" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.N8" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.NB" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.NC" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.O2" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OC" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OD" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OZ" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.02" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.03" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.06" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.08" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.09" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.13" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.16" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.17" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.19" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.36" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.3C" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.42" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.44" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.46" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.5F" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.65" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.6C" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.6D" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.74" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.82" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.A5" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.03" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.05" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.06" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.08" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.09" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.10" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.13" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.17" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.18" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.19" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.22" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.36" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.3C" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.42" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.44" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.47" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.52" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.5F" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.65" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.6C" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.6D" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.A5" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.01" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.02" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.03" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.08" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.09" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.10" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.17" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.19" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.44" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.5F" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.01" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.02" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.03" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.08" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.09" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.10" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.17" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.19" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.44" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.5F" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980653F_120s.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980653F_from_Passat_for_all_cars.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654G_tiguan_tja.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_0271_0272.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_Skoda.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_tiguan_tja.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_tiguan_xl_tja.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654L_0610_1.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654L_0610_2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654S.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_Kodiaq.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_KodiaqTJA.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_SuperB.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654_1272_Kodiaq.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.h_tiguan_60sec.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_kodiaq_3Q0980654L_60sec.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_koidaq_stock_3QD980654A_Unknown.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_tiguan_3Q0980654L_60sec.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_tiguan_stock.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.001_C52B_octavia.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.002_2B10_kodiaq.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.003_F111_superbkombi.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.004_0C8A_passat.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.005_5A79_superbliftback.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.006_7642.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.007_3A52_Dynaudio_Golf7.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.008_D5C5_Q8.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.009_DD2A_SD.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.001_10bdbd.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.002_107fa3.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.003_10BFF1.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.004_10b7a6.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.4d.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.8d.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.9ass.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.universal.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.001_g79884.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.002_23e08b.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.003_g8ad9a.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.004_bj91a4.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.005_3541a6.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.006_213a24.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.007_22c36d.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.008_256654.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.009_15d4a9.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.010_00e567.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.011_bj57d2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.012_bj0214.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.013_bj3e18.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.014_00a771.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.015_bjb3ea.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.016_3A3D.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.017_4c44.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.018_g70e82.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.019_0048ae.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.020_E422B5.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.021_CL77BC.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.022_552D57.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.023_2479CC.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.024_228E02.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.025_A5E769.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x7100.001_011cdb.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.dataset0x7100.002_103e64.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib2x3b00.001_2180.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.001_3dd54237.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.002_0DE28DA2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.003_0DE28DA2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.004_0DE28DA2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.005_5126BBEE.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.006_0DE28DA2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.007_af89a76e.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.008_c93a0cdd.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.009_d87f17c5.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.010_f7dfa3a9.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.011_2BF2B596.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.012_ADA8DBC3.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.013_F16CED8F.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.014_268361EB.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.015_70D33DFD.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.016_7DF1EF82.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.017_765842EA.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.018_671D59F2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.019_80E50055.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.001_af89a76e.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.002_c93a0cdd.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.003_d87f17c5.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.004_f7dfa3a9.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.005_2BF2B596.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.006_ADA8DBC3.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.007_F16CED8F.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.008_268361EB.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.009_70D33DFD.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.010_7DF1EF82.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.011_765842EA.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.012_671D59F2.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.013_80E50055.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.014_9AD5DF21.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.015_c89fb933.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.016_01EE62CD.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.mib3sound.017_3BC7ADB3.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.rapid2020_7202_sound_ann.rapid2002_7202_6spk.dat" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Golf7_Variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Passat.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.SuperB_Combi.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_g.Octavia_SuperB.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_g.Tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Hatchback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Limo.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Sportsback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Arteon.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Ateca.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Hatchback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Hatchback_A8T.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Variant_A8T.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Kodiaq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Leon.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Hatchback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Hatchback_RS.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Scout.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Variant_RS.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Alltrack_HC.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Limo_HC.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Variant_HC.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Sportsvan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Superb_Combi.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Superb_Limo.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Tiguan_XL.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.T_Roc.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.A3_all.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Arteon.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Ateca.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Caddy.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Hatchback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Hatchback_R.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Variant_R.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Kodiaq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_3oors.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_5oors.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_ST.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Kombi.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Kombi_RS.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Limo.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Limo_RS.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Scout.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Limo.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Limo_XC.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Variant_XC.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Q2.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Sportsvan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.T-Roc.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Tiguan_Long.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Universal_TJA_EA_VZA.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.A1.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Q3.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Taraco_H09.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Taraco_H12.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Jetta.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Taos.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Tiguan_FL_Allspace.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Tiguan_no_VZE.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.T_Roc_08.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.T_Roc_10.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Hatchback_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Limo_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Sportsback_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Hatchback_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Hatchback_A8T_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Variant_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Variant_A8T_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Hatchback_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Hatchback_RS_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Scout_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Variant_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Variant_RS_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Alltrack_HC_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Limo_HC_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Variant_HC_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Sportsvan_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Superb_Combi_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Superb_Limo_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Tiguan_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Tiguan_XL_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Touran_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_A3_all_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Arteon_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Ateca_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Hatchback_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Hatchback_R_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Variant_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Variant_R_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Kodiaq_120-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Kodiaq_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_3oors_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_5oors_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_ST_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Kombi_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Kombi_RS_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Limo_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Limo_RS_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Scout_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Limo_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Limo_XC_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Variant_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Variant_XC_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Q2_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Sportsvan_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_T-Roc_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Tiguan_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Tiguan_Long_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Touran_60-.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107aa_03ce_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_01fb_touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0285_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0316_arteon.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0327_q3.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0333_kamiq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107g_0113_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107g_015e_touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107h_0177_passat_b8.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_00fe_passat_b8.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0113_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0142_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0157_touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_015d_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0177_magotan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_01f6_passatvariant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_01f6_passat_variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_01a7_kodiaq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_021e_atlas_terramont.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_0225_passat_b8.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_023c_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_023d_superbcombi.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_025c_touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_01b0_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_01f7_passat_variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_021b_tiguan_allspace.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_0221_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_0269_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_028f_arteon.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107n_02d6_troc.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_01f8_passat_variant.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_026c_atlas_terramont.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_027e_karoq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_027f_kodiaq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_0285_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_028d_kodiaq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_021b_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_021d_tiguanallspace.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_025c_touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_026b_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_028e_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_01f8_passat_b8.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_01fb_touran.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_021a_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_026a_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_027f_kodiaq.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_028e_superbliftback.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_0305_tiguan.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_0359_scala.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_035c_q3.bin" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.micro.vag" />
+    <None Remove="CarScannerMaui.EmbeddedFiles.vag.strings.vag" />
+    <None Remove="Ptiny" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.brands.db" LogicalName="CarScannerMaui.EmbeddedFiles.brands.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.AlfaRomeo.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.AlfaRomeo.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.BMW.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.BMW.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Changan.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Changan.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.chery_cvt25.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.chery_cvt25.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Chrysler.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Chrysler.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Continental_Synerject_Easy_U.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Continental_Synerject_Easy_U.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.delphimt05.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.delphimt05.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Fiat.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Fiat.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Ford.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Ford.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.GM.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.GM.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh54wd.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh54wd.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5bcm.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5bcm.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5gen2.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5gen2.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5tod.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5tod.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5_4G63T.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5_4G63T.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Honda.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Honda.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Hyundai_Kia.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Hyundai_Kia.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.isuzu.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.isuzu.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.JaguarLandRover.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.JaguarLandRover.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.ladavestangpp.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.ladavestangpp.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Lambo.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Lambo.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Lincoln.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Lincoln.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Mazda.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Mazda.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Mercedes_Benz.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Mercedes_Benz.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Mercury.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Mercury.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Mitsubishi.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Mitsubishi.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Nissan.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Nissan.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.OBDII.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.OBDII.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Oldsmobile.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Oldsmobile.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Peugeot_Citroen.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Peugeot_Citroen.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Plymouth.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Plymouth.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Porsche.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Porsche.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Proton.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Proton.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Renault.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Renault.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Saab.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Saab.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Subaru.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Subaru.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Suzuki.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Suzuki.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.TOYOTA.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.TOYOTA.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Volvo.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Volvo.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.ВАЗ_Bosch_M7.9.7.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.ВАЗ_Bosch_M7.9.7.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.ВАЗ_Январь_5.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.ВАЗ_Январь_5.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.УАЗ_Bosch_ME17.9.71.db" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.УАЗ_Bosch_ME17.9.71.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.a4b9adaptations.db" LogicalName="CarScannerMaui.EmbeddedFiles.a4b9adaptations.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.fabianj.db" LogicalName="CarScannerMaui.EmbeddedFiles.fabianj.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.havalh5.db" LogicalName="CarScannerMaui.EmbeddedFiles.havalh5.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.haval_hut.db" LogicalName="CarScannerMaui.EmbeddedFiles.haval_hut.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.hondareset.db" LogicalName="CarScannerMaui.EmbeddedFiles.hondareset.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.hyundaiparkingbrake.db" LogicalName="CarScannerMaui.EmbeddedFiles.hyundaiparkingbrake.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.kiabcm.db" LogicalName="CarScannerMaui.EmbeddedFiles.kiabcm.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.kiadashboardvariant.db" LogicalName="CarScannerMaui.EmbeddedFiles.kiadashboardvariant.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.kiaengine2124actuators.db" LogicalName="CarScannerMaui.EmbeddedFiles.kiaengine2124actuators.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.kiaenginelowactuators.db" LogicalName="CarScannerMaui.EmbeddedFiles.kiaenginelowactuators.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.kiaservice.db" LogicalName="CarScannerMaui.EmbeddedFiles.kiaservice.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.kiasmartjunction.db" LogicalName="CarScannerMaui.EmbeddedFiles.kiasmartjunction.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.kiatpms.db" LogicalName="CarScannerMaui.EmbeddedFiles.kiatpms.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.leafze0.db" LogicalName="CarScannerMaui.EmbeddedFiles.leafze0.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.mqbadaptations.db" LogicalName="CarScannerMaui.EmbeddedFiles.mqbadaptations.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.mqb_camera_fusion.db" LogicalName="CarScannerMaui.EmbeddedFiles.mqb_camera_fusion.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.mqb_swap_custom_coding.db" LogicalName="CarScannerMaui.EmbeddedFiles.mqb_swap_custom_coding.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.pq26adaptations.db" LogicalName="CarScannerMaui.EmbeddedFiles.pq26adaptations.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.pq26newrapid2020.db" LogicalName="CarScannerMaui.EmbeddedFiles.pq26newrapid2020.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.pq35adaptations.db" LogicalName="CarScannerMaui.EmbeddedFiles.pq35adaptations.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.q7mq8.db" LogicalName="CarScannerMaui.EmbeddedFiles.q7mq8.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.rav4.db" LogicalName="CarScannerMaui.EmbeddedFiles.rav4.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.t32.db" LogicalName="CarScannerMaui.EmbeddedFiles.t32.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.tiggo7plus_bcm.db" LogicalName="CarScannerMaui.EmbeddedFiles.tiggo7plus_bcm.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.tiguan1fl.db" LogicalName="CarScannerMaui.EmbeddedFiles.tiguan1fl.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.tlcprado150.db" LogicalName="CarScannerMaui.EmbeddedFiles.tlcprado150.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.tnffl.db" LogicalName="CarScannerMaui.EmbeddedFiles.tnffl.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vagmeb.db" LogicalName="CarScannerMaui.EmbeddedFiles.vagmeb.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vagplatforms.db" LogicalName="CarScannerMaui.EmbeddedFiles.vagplatforms.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.vagmodelcodes_crypto.db" LogicalName="CarScannerMaui.EmbeddedFiles.vag.vagmodelcodes_crypto.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vestam86.db" LogicalName="CarScannerMaui.EmbeddedFiles.vestam86.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vestang.db" LogicalName="CarScannerMaui.EmbeddedFiles.vestang.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.volvo.db" LogicalName="CarScannerMaui.EmbeddedFiles.volvo.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.yeti.db" LogicalName="CarScannerMaui.EmbeddedFiles.yeti.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.ABSESC_X_ALL_1003.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.ABSESC_X_ALL_1003.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.ABSESC_X_ALL_10C0.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.ABSESC_X_ALL_10C0.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.APB_H45_P32M_V16.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.APB_H45_P32M_V16.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.A_IVI.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.A_IVI.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.A_IVI_Premium_Amplifier_v0.12__1.2.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.A_IVI_Premium_Amplifier_v0.12__1.2.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.ClimBoxGen1__2.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.ClimBoxGen1__2.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.ClimBoxGen3__4.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.ClimBoxGen3__4.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.Cluster_L1_L2_SW_ALL.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.Cluster_L1_L2_SW_ALL.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.CLUSTER_X52_X67_X79_X92_ALL.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.CLUSTER_X52_X67_X79_X92_ALL.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.CLUSTER_XBG_XBC_XBA_XBB_PY1B_X07_X98_X87_X82_XHA_XNN_ALL.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.CLUSTER_XBG_XBC_XBA_XBB_PY1B_X07_X98_X87_X82_XHA_XNN_ALL.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.CMFB_CEPS_JTEKT_V3.2_20181030T122041.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.CMFB_CEPS_JTEKT_V3.2_20181030T122041.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EDC17C84_11_10C0.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EDC17C84_11_10C0.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMM2_T4_VS_SW_1__1_5.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMM2_T4_VS_SW_1__1_5.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMM2_T4_VS_SW_2_3_4_5.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMM2_T4_VS_SW_2_3_4_5.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_10.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_10.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_11_12_13.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_11_12_13.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_14_15.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMM_EDISON_SW_14_15.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS312X_11_10C0.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS312X_11_10C0.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3140_11_1003.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3140_11_1003.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3140_29_1003.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3140_29_1003.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3141_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3141_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3141_29.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3141_29.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3150_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3150_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3155_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3155_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3160_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3160_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3160_29.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3160_29.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3161_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3161_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS3161_29.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS3161_29.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS316x_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS316x_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.EMS316x_29.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.EMS316x_29.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.H45_ph2_METER.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.H45_ph2_METER.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MD1CS006_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MD1CS006_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MD1CS006_29.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MD1CS006_29.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MD1CS016_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MD1CS016_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MD1CS016_29.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MD1CS016_29.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MDG1_7A00_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MDG1_7A00_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MDG1_7A00_29.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MDG1_7A00_29.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.ME17_920_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.ME17_920_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.ME17_923_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.ME17_923_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MEG17_920_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MEG17_920_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.MG1CA_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.MG1CA_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.N_P32M_BCM_20100621_MHPark_forPh2.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.N_P32M_BCM_20100621_MHPark_forPh2.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.N_PB1D_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.N_PB1D_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.PP_vesta.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.PP_vesta.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.PP_vesta_ng.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.PP_vesta_ng.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.renault.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.renault.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.SID307_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.SID307_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.SID309_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.SID309_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.SID310_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.SID310_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.SID321_11.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.SID321_11.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.T4_VS_BCM_SW_ALL.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.T4_VS_BCM_SW_ALL.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.T4_VS_HFM_2.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.T4_VS_HFM_2.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.Renault.V50_1.db" LogicalName="CarScannerMaui.EmbeddedFiles.Renault.V50_1.db" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Changan.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Changan.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.delphimt05.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.delphimt05.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh54wd.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh54wd.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5bcm.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5bcm.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5gen2.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5gen2.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5tod.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5tod.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5_4G63T.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.havalh5_4G63T.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Hyundai_Kia.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Hyundai_Kia.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.OBDII.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.OBDII.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Renault.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Renault.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db.ru" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db.ru" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.Chrysler.db.tr" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.Chrysler.db.tr" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db.de" LogicalName="CarScannerMaui.EmbeddedFiles.dtcdb.VAG.db.de" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.mqb_light_functions" LogicalName="CarScannerMaui.EmbeddedFiles.mqb_light_functions" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.mqb_light_types" LogicalName="CarScannerMaui.EmbeddedFiles.mqb_light_types" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.profiles_cat" LogicalName="CarScannerMaui.EmbeddedFiles.profiles_cat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.profiles_db_0" LogicalName="CarScannerMaui.EmbeddedFiles.profiles_db_0" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.profiles_db_1" LogicalName="CarScannerMaui.EmbeddedFiles.profiles_db_1" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.profiles_db_2" LogicalName="CarScannerMaui.EmbeddedFiles.profiles_db_2" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.profiles_db_3" LogicalName="CarScannerMaui.EmbeddedFiles.profiles_db_3" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.001_96D5" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.001_96D5" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.002_22B5" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.002_22B5" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.003_D478" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.003_D478" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.004_6086" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.004_6086" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.005_094C" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.005_094C" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.006_CF3A" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.006_CF3A" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.007_5C8A" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.007_5C8A" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.008_390E" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000mlbevo.008_390E" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.F4" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.F4" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.G7" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.G7" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.I3" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.I3" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.I7" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.I7" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.IB" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.IB" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.J6" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.J6" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.JA" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.JA" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.JC" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.JC" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.KN" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.KN" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.L2" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.L2" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.LK" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.LK" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.LP" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.LP" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M1" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M1" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M2" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M2" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M9" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.M9" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.MB" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.MB" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.N8" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.N8" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.NB" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.NB" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.NC" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.NC" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.O2" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.O2" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OC" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OC" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OD" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OD" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OZ" LogicalName="CarScannerMaui.EmbeddedFiles.vag.fpa3Q0907530.OZ" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.02" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.02" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.03" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.03" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.06" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.06" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.08" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.08" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.09" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.09" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.13" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.13" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.16" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.16" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.17" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.17" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.19" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.19" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.36" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.36" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.3C" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.3C" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.42" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.42" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.44" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.44" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.46" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.46" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.5F" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.5F" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.65" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.65" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.6C" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.6C" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.6D" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.6D" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.74" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.74" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.82" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.82" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.A5" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mlbevo.backup.A5" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.03" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.03" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.05" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.05" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.06" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.06" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.08" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.08" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.09" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.09" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.10" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.10" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.13" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.13" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.17" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.17" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.18" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.18" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.19" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.19" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.22" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.22" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.36" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.36" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.3C" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.3C" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.42" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.42" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.44" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.44" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.47" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.47" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.52" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.52" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.5F" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.5F" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.65" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.65" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.6C" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.6C" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.6D" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.6D" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.A5" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mqb.backup.A5" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.01" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.01" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.02" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.02" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.03" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.03" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.08" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.08" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.09" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.09" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.10" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.10" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.17" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.17" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.19" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.19" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.44" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.44" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.5F" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq262020.backup.5F" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.01" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.01" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.02" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.02" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.03" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.03" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.08" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.08" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.09" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.09" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.10" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.10" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.17" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.17" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.19" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.19" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.44" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.44" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.5F" LogicalName="CarScannerMaui.EmbeddedFiles.vag.pq26.backup.5F" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980653F_120s.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980653F_120s.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980653F_from_Passat_for_all_cars.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980653F_from_Passat_for_all_cars.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654G_tiguan_tja.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654G_tiguan_tja.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_0271_0272.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_0271_0272.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_Skoda.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_Skoda.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_tiguan_tja.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_tiguan_tja.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_tiguan_xl_tja.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654H_tiguan_xl_tja.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654L_0610_1.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654L_0610_1.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654L_0610_2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654L_0610_2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654S.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3Q0980654S.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_Kodiaq.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_Kodiaq.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_KodiaqTJA.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_KodiaqTJA.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_SuperB.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654A_1611_SuperB.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654_1272_Kodiaq.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.3QD980654_1272_Kodiaq.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.h_tiguan_60sec.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.h_tiguan_60sec.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_kodiaq_3Q0980654L_60sec.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_kodiaq_3Q0980654L_60sec.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_koidaq_stock_3QD980654A_Unknown.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_koidaq_stock_3QD980654A_Unknown.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_tiguan_3Q0980654L_60sec.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_tiguan_3Q0980654L_60sec.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_tiguan_stock.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5tja.l_tiguan_stock.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.001_C52B_octavia.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.001_C52B_octavia.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.002_2B10_kodiaq.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.002_2B10_kodiaq.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.003_F111_superbkombi.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.003_F111_superbkombi.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.004_0C8A_passat.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.004_0C8A_passat.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.005_5A79_superbliftback.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.005_5A79_superbliftback.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.006_7642.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.006_7642.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.007_3A52_Dynaudio_Golf7.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.007_3A52_Dynaudio_Golf7.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.008_D5C5_Q8.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.008_D5C5_Q8.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.009_DD2A_SD.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.cantonmib2.009_DD2A_SD.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.001_10bdbd.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.001_10bdbd.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.002_107fa3.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.002_107fa3.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.003_10BFF1.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.003_10BFF1.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.004_10b7a6.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x0700.004_10b7a6.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.4d.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.4d.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.8d.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.8d.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.9ass.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.9ass.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.universal.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x1000.universal.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.001_g79884.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.001_g79884.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.002_23e08b.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.002_23e08b.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.003_g8ad9a.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.003_g8ad9a.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.004_bj91a4.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.004_bj91a4.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.005_3541a6.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.005_3541a6.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.006_213a24.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.006_213a24.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.007_22c36d.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.007_22c36d.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.008_256654.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.008_256654.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.009_15d4a9.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.009_15d4a9.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.010_00e567.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.010_00e567.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.011_bj57d2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.011_bj57d2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.012_bj0214.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.012_bj0214.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.013_bj3e18.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.013_bj3e18.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.014_00a771.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.014_00a771.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.015_bjb3ea.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.015_bjb3ea.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.016_3A3D.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.016_3A3D.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.017_4c44.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.017_4c44.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.018_g70e82.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.018_g70e82.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.019_0048ae.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.019_0048ae.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.020_E422B5.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.020_E422B5.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.021_CL77BC.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.021_CL77BC.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.022_552D57.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.022_552D57.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.023_2479CC.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.023_2479CC.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.024_228E02.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.024_228E02.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.025_A5E769.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x3000.025_A5E769.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x7100.001_011cdb.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x7100.001_011cdb.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.dataset0x7100.002_103e64.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.dataset0x7100.002_103e64.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib2x3b00.001_2180.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib2x3b00.001_2180.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.001_3dd54237.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.001_3dd54237.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.002_0DE28DA2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.002_0DE28DA2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.003_0DE28DA2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.003_0DE28DA2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.004_0DE28DA2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.004_0DE28DA2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.005_5126BBEE.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.005_5126BBEE.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.006_0DE28DA2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.006_0DE28DA2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.007_af89a76e.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.007_af89a76e.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.008_c93a0cdd.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.008_c93a0cdd.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.009_d87f17c5.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.009_d87f17c5.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.010_f7dfa3a9.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.010_f7dfa3a9.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.011_2BF2B596.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.011_2BF2B596.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.012_ADA8DBC3.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.012_ADA8DBC3.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.013_F16CED8F.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.013_F16CED8F.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.014_268361EB.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.014_268361EB.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.015_70D33DFD.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.015_70D33DFD.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.016_7DF1EF82.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.016_7DF1EF82.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.017_765842EA.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.017_765842EA.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.018_671D59F2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.018_671D59F2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.019_80E50055.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3soundpq26.019_80E50055.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.001_af89a76e.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.001_af89a76e.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.002_c93a0cdd.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.002_c93a0cdd.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.003_d87f17c5.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.003_d87f17c5.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.004_f7dfa3a9.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.004_f7dfa3a9.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.005_2BF2B596.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.005_2BF2B596.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.006_ADA8DBC3.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.006_ADA8DBC3.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.007_F16CED8F.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.007_F16CED8F.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.008_268361EB.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.008_268361EB.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.009_70D33DFD.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.009_70D33DFD.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.010_7DF1EF82.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.010_7DF1EF82.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.011_765842EA.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.011_765842EA.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.012_671D59F2.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.012_671D59F2.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.013_80E50055.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.013_80E50055.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.014_9AD5DF21.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.014_9AD5DF21.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.015_c89fb933.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.015_c89fb933.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.016_01EE62CD.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.016_01EE62CD.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.mib3sound.017_3BC7ADB3.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.mib3sound.017_3BC7ADB3.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.rapid2020_7202_sound_ann.rapid2002_7202_6spk.dat" LogicalName="CarScannerMaui.EmbeddedFiles.vag.rapid2020_7202_sound_ann.rapid2002_7202_6spk.dat" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Golf7_Variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Golf7_Variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Passat.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Passat.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.SuperB_Combi.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.SuperB_Combi.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_f.Touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_g.Octavia_SuperB.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_g.Octavia_SuperB.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_g.Tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_g.Tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Hatchback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Hatchback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Limo.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Limo.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Sportsback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.A3_Sportsback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Arteon.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Arteon.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Ateca.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Ateca.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Hatchback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Hatchback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Hatchback_A8T.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Hatchback_A8T.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Variant_A8T.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Golf_Variant_A8T.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Kodiaq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Kodiaq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Leon.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Leon.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Hatchback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Hatchback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Hatchback_RS.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Hatchback_RS.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Scout.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Scout.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Variant_RS.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Octavia_Variant_RS.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Alltrack_HC.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Alltrack_HC.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Limo_HC.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Limo_HC.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Variant_HC.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Passat_Variant_HC.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Sportsvan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Sportsvan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Superb_Combi.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Superb_Combi.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Superb_Limo.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Superb_Limo.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Tiguan_XL.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Tiguan_XL.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.Touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.T_Roc.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_h.T_Roc.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.A3_all.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.A3_all.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Arteon.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Arteon.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Ateca.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Ateca.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Caddy.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Caddy.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Hatchback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Hatchback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Hatchback_R.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Hatchback_R.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Variant_R.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Golf_Variant_R.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Kodiaq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Kodiaq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_3oors.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_3oors.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_5oors.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_5oors.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_ST.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Leon_ST.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Kombi.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Kombi.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Kombi_RS.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Kombi_RS.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Limo.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Limo.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Limo_RS.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Limo_RS.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Scout.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Octavia_Scout.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Limo.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Limo.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Limo_XC.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Limo_XC.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Variant_XC.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Passat_Variant_XC.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Q2.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Q2.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Sportsvan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Sportsvan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.T-Roc.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.T-Roc.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Tiguan_Long.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Tiguan_Long.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Universal_TJA_EA_VZA.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_l.Universal_TJA_EA_VZA.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.A1.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.A1.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Q3.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Q3.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Taraco_H09.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Taraco_H09.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Taraco_H12.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_m.Taraco_H12.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Jetta.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Jetta.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Taos.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Taos.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Tiguan_FL_Allspace.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Tiguan_FL_Allspace.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Tiguan_no_VZE.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.Tiguan_no_VZE.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.T_Roc_08.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.T_Roc_08.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.T_Roc_10.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_3q0_s.T_Roc_10.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Hatchback_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Hatchback_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Limo_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Limo_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Sportsback_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_A3_Sportsback_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Hatchback_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Hatchback_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Hatchback_A8T_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Hatchback_A8T_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Variant_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Variant_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Variant_A8T_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Golf_Variant_A8T_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Hatchback_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Hatchback_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Hatchback_RS_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Hatchback_RS_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Scout_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Scout_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Variant_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Variant_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Variant_RS_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Octavia_Variant_RS_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Alltrack_HC_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Alltrack_HC_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Limo_HC_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Limo_HC_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Variant_HC_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Passat_Variant_HC_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Sportsvan_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Sportsvan_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Superb_Combi_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Superb_Combi_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Superb_Limo_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Superb_Limo_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Tiguan_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Tiguan_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Tiguan_XL_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Tiguan_XL_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Touran_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654H_wTJ_Touran_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_A3_all_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_A3_all_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Arteon_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Arteon_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Ateca_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Ateca_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Hatchback_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Hatchback_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Hatchback_R_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Hatchback_R_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Variant_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Variant_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Variant_R_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Golf_Variant_R_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Kodiaq_120-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Kodiaq_120+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Kodiaq_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Kodiaq_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_3oors_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_3oors_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_5oors_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_5oors_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_ST_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Leon_ST_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Kombi_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Kombi_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Kombi_RS_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Kombi_RS_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Limo_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Limo_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Limo_RS_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Limo_RS_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Scout_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Octavia_Scout_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Limo_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Limo_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Limo_XC_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Limo_XC_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Variant_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Variant_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Variant_XC_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Passat_Variant_XC_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Q2_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Q2_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Sportsvan_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Sportsvan_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_T-Roc_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_T-Roc_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Tiguan_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Tiguan_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Tiguan_Long_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Tiguan_Long_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Touran_60-.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.a5_60sec.A5_3Q0980654L_wTJ_Touran_60+.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107aa_03ce_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107aa_03ce_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_01fb_touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_01fb_touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0285_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0285_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0316_arteon.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0316_arteon.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0327_q3.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0327_q3.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0333_kamiq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107ab_0333_kamiq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107g_0113_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107g_0113_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107g_015e_touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107g_015e_touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107h_0177_passat_b8.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107h_0177_passat_b8.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_00fe_passat_b8.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_00fe_passat_b8.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0113_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0113_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0142_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0142_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0157_touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0157_touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_015d_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_015d_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0177_magotan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_0177_magotan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_01f6_passatvariant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_01f6_passatvariant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_01f6_passat_variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107j_01f6_passat_variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_01a7_kodiaq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_01a7_kodiaq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_021e_atlas_terramont.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_021e_atlas_terramont.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_0225_passat_b8.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_0225_passat_b8.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_023c_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_023c_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_023d_superbcombi.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_023d_superbcombi.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_025c_touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107l_025c_touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_01b0_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_01b0_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_01f7_passat_variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_01f7_passat_variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_021b_tiguan_allspace.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_021b_tiguan_allspace.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_0221_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_0221_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_0269_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_0269_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_028f_arteon.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107m_028f_arteon.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107n_02d6_troc.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107n_02d6_troc.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_01f8_passat_variant.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_01f8_passat_variant.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_026c_atlas_terramont.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_026c_atlas_terramont.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_027e_karoq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_027e_karoq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_027f_kodiaq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_027f_kodiaq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_0285_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_0285_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_028d_kodiaq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107p_028d_kodiaq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_021b_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_021b_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_021d_tiguanallspace.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_021d_tiguanallspace.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_025c_touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_025c_touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_026b_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_026b_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_028e_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107q_028e_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_01f8_passat_b8.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_01f8_passat_b8.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_01fb_touran.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_01fb_touran.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_021a_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_021a_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_026a_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_026a_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_027f_kodiaq.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_027f_kodiaq.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_028e_superbliftback.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_028e_superbliftback.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_0305_tiguan.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_0305_tiguan.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_0359_scala.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_0359_scala.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_035c_q3.bin" LogicalName="CarScannerMaui.EmbeddedFiles.vag.tailgate6d._5q0959107s_035c_q3.bin" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.micro.vag" LogicalName="CarScannerMaui.EmbeddedFiles.vag.micro.vag" />
+    <EmbeddedResource Include="CarScannerMaui.EmbeddedFiles.vag.strings.vag" LogicalName="CarScannerMaui.EmbeddedFiles.vag.strings.vag" />
+    <EmbeddedResource Include="Ptiny" LogicalName="Ptiny" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Maui.Controls.Xaml">
+      <HintPath>..\dlls\Microsoft.Maui.Controls.Xaml.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Maui.Controls">
+      <HintPath>..\dlls\Microsoft.Maui.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Maui.Graphics">
+      <HintPath>..\dlls\Microsoft.Maui.Graphics.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Maui">
+      <HintPath>..\dlls\Microsoft.Maui.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ObjectModel">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ComponentModel.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalizationResourceManager.Maui">
+      <HintPath>..\dlls\LocalizationResourceManager.Maui.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Maui.Essentials">
+      <HintPath>..\dlls\Microsoft.Maui.Essentials.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\dlls\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Plugin.BLE.Abstractions">
+      <HintPath>..\dlls\Plugin.BLE.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ComponentModel.TypeConverter.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp">
+      <HintPath>..\dlls\SkiaSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="MR.Gestures">
+      <HintPath>..\dlls\MR.Gestures.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Security.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.IO.Compression.dll</HintPath>
+    </Reference>
+    <Reference Include="CommunityToolkit.Maui.Core">
+      <HintPath>..\dlls\CommunityToolkit.Maui.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Collections.Concurrent.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Channels">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Threading.Channels.dll</HintPath>
+    </Reference>
+    <Reference Include="SQLite-net">
+      <HintPath>..\dlls\SQLite-net.dll</HintPath>
+    </Reference>
+    <Reference Include="ZLinq">
+      <HintPath>..\dlls\ZLinq.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Maui.Toolkit">
+      <HintPath>..\dlls\Syncfusion.Maui.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Maui.Controls.Maps">
+      <HintPath>..\dlls\Microsoft.Maui.Controls.Maps.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Maui.Maps">
+      <HintPath>..\dlls\Microsoft.Maui.Maps.dll</HintPath>
+    </Reference>
+    <Reference Include="CommunityToolkit.Maui">
+      <HintPath>..\dlls\CommunityToolkit.Maui.dll</HintPath>
+    </Reference>
+    <Reference Include="Maui.ColorPicker">
+      <HintPath>..\dlls\Maui.ColorPicker.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp.Views.Maui.Controls">
+      <HintPath>..\dlls\SkiaSharp.Views.Maui.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp.Views.Maui.Core">
+      <HintPath>..\dlls\SkiaSharp.Views.Maui.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp.HarfBuzz">
+      <HintPath>..\dlls\SkiaSharp.HarfBuzz.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Security">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XDocument">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Xml.XDocument.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Text.Encoding.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.TraceSource">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Diagnostics.TraceSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Text.RegularExpressions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Threading.ThreadPool.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions">
+      <HintPath>..\dlls\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ComponentModel.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Mail">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Mail.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Runtime.InteropServices.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Threading.Thread.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Console.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Parallel">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Threading.Tasks.Parallel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.NonGeneric">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Collections.NonGeneric.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.IO.Compression.ZipFile.dll</HintPath>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.batteries_v2">
+      <HintPath>..\dlls\SQLitePCLRaw.batteries_v2.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Xml.ReaderWriter.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Maui.Controls">
+      <HintPath>..\dlls\Microsoft.Maui.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Security.Cryptography.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Security.Cryptography.Algorithms.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

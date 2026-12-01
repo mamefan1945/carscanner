@@ -1,0 +1,63 @@
+namespace CarScannerMaui.Coding.DB.MQB;
+
+internal static class VagModelDetector
+{
+	public static string GetModelFromVin(string vin)
+	{
+		return vin.Substring(6, 2).ToUpper() switch
+		{
+			"11" => "Beetle (Brazilian, Mexican, Nigerian)", 
+			"13" => "Scirocco 3", 
+			"16" => "Beetle (2012-on)", 
+			"1C" => "New Beetle (US market)", 
+			"1F" => "Eos", 
+			"1K" => "Golf and Jetta 5, 6", 
+			"1T" => "Touran", 
+			"1Y" => "New Beetle Cabriolet", 
+			"24" => "T3 Transporter Single/Double Cab Pickup", 
+			"25" => "T3 Transporter Van, Kombi, Bus, Caravelle", 
+			"28" => "LT Transporter 1", 
+			"2D" => "LT Transporter 2", 
+			"2E" => "Crafter 1", 
+			"2H" => "Amarok", 
+			"2K" => "Caddy, Caddy Maxi 3", 
+			"30" => "Fox (US model ex-Brazil)", 
+			"3B" => "Passat 5", 
+			"3C" => "Passat 6, 7, 8, CC", 
+			"3D" => "Phaeton", 
+			"3H" => "Arteon", 
+			"53" => "Scirocco 1, 2", 
+			"5K" => "Golf and Jetta 6", 
+			"5M" => "Golf Plus", 
+			"5N" => "Tiguan 1, 2, Tiguan Allspace", 
+			"5Z" => "Fox (Europe)", 
+			"6K" => "Polo Classic, Variant 3", 
+			"6N" => "Polo 3", 
+			"6R" => "Polo 5", 
+			"6X" => "Lupo", 
+			"70" => "T4 Transporter Vans and Pickups", 
+			"75" => "Taro", 
+			"7H" => "T5 Transporter, T6.1 Transporter", 
+			"7J" => "T6 Transporter", 
+			"7L" => "Touareg 1", 
+			"7M" => "Sharan", 
+			"7P" => "Touareg 2", 
+			"86" => "Polo and Derby 1 and 2", 
+			"87" => "Polo Coupe", 
+			"9C" => "New Beetle", 
+			"9K" => "Caddy 2 Van (ex-SEAT Ibiza)", 
+			"9N" => "Polo 4", 
+			"9U" => "Caddy 2 Pickup (ex-Skoda Felicia)", 
+			"A1" => "T-Roc", 
+			"AA" => "Up!", 
+			"AU" => "Golf 7", 
+			"AW" => "Polo 6", 
+			"C1" => "T-Cross", 
+			"CD" => "Golf 8", 
+			"SK" => "Caddy 4", 
+			"SY" => "Crafter 2", 
+			"NS" => "Kodiaq", 
+			_ => "Unknown", 
+		};
+	}
+}

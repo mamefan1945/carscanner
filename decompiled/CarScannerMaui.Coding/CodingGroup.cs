@@ -1,0 +1,38 @@
+namespace CarScannerMaui.Coding;
+
+public enum CodingGroup
+{
+	Other,
+	Assistance,
+	Brakes,
+	Boot,
+	Climate,
+	Dashboard,
+	EngineAndPowertrain,
+	ExteriorLights,
+	InteriorLights,
+	Multimedia,
+	Mirrors,
+	Roof,
+	Seats,
+	SoundsAndAlarms,
+	Washer,
+	ManualLightConfiguration,
+	ServiceProcedures,
+	LongCoding,
+	Doors,
+	TPMS,
+	AntiTheftAlarm,
+	FeedbackSignals,
+	DashboardDimming,
+	MultimediaSoundQuality,
+	DatasetDump,
+	BackupCreator,
+	ServiceReminderReset,
+	ParkingSensors,
+	Windows,
+	Battery,
+	AWD,
+	Suspension,
+	SFD
+}
