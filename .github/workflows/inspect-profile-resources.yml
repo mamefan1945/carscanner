@@ -61,6 +61,14 @@ jobs:
           cat profile-inspection/droid-common-files.txt
           cat profile-inspection/native-bridge.txt
           cp platform-decompiled/CarScannerMaui.Droid.Common/b.cs profile-inspection/native-bridge-class.cs
+          grep -R -n -E 'class c[[:space:]]*\{|static string a\(|string a\(' platform-decompiled platform-decompiled-main > profile-inspection/obfuscated-string-decoder-locations.txt || true
+          cat profile-inspection/obfuscated-string-decoder-locations.txt
+          for f in resources/lib/arm64-v8a/libvndctx.so resources/lib/arm64-v8a/libvndres.so resources/lib/arm64-v8a/libarc.bin.so; do
+            echo "=== $f ===" >> profile-inspection/native-export-inspection.txt
+            (readelf -Ws "$f" 2>/dev/null || true) >> profile-inspection/native-export-inspection.txt
+            (strings "$f" | grep -i -E 'shift|stream|transform|profile|decrypt|encrypt|vndctx|vndres' || true) >> profile-inspection/native-export-inspection.txt
+          done
+          cat profile-inspection/native-export-inspection.txt
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
