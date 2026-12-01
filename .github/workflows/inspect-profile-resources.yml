@@ -47,6 +47,8 @@ jobs:
           ilspycmd -p -o platform-decompiled-main dlls/CarScannerMaui.dll
           grep -R -n -E 'GetShiftStream2|GetShiftStream3|GetShiftStream\(' platform-decompiled platform-decompiled-main > profile-inspection/shift-stream-implementations.txt || true
           cat profile-inspection/shift-stream-implementations.txt
+          sed -n '560,635p' platform-decompiled/CarScannerMaui.Droid.Services/PlatformCommonServiceImplementationDroid.cs > profile-inspection/platform-common-service-methods.txt
+          cat profile-inspection/platform-common-service-methods.txt
           grep -R -n -E 'class .*CommonService|IPlatformCommonService' platform-decompiled platform-decompiled-main > profile-inspection/common-service-types.txt || true
       - uses: actions/upload-artifact@v4
         with:
